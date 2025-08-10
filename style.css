@@ -1,0 +1,81 @@
+/* Default Theme Variables */
+:root {
+    --header-footer-bg: #228b22;
+    --sidebar-bg: #f5f5f5;
+    --content-bg: #ffffff;
+    --text-color: #000000;
+}
+
+/* Dark Mode Theme Variables */
+.dark-mode {
+    --header-footer-bg: #222;
+    --sidebar-bg: #333;
+    --content-bg: #111;
+    --text-color: #ffffff;
+}
+
+/* Dashboard Container */
+.dashboard {
+    border: 2px solid #000;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+/* Header */
+.header {
+    background-color: var(--header-footer-bg);
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Dark mode toggle style */
+.dark-mode-toggle {
+    font-size: 14px;
+}
+
+/* Main Section */
+.main {
+    display: flex;
+    min-height: 300px;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: var(--sidebar-bg);
+    padding: 15px;
+    width: 150px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    color: purple;
+    text-decoration: underline;
+}
+
+/* Content */
+.content {
+    background-color: var(--content-bg);
+    color: var(--text-color);
+    flex: 1;
+    padding: 20px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--header-footer-bg);
+    color: white;
+    text-align: center;
+    padding: 5px;
+    font-size: 14px;
+}
